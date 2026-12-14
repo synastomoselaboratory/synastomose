@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Herbert replay case",
+  "type": "object",
+  "required": ["id", "input", "expected_operation", "pass_criteria"],
+  "properties": {
+    "id": {"type": "string"},
+    "input": {"type": "string"},
+    "context": {"type": "string"},
+    "expected_operation": {"type": "string"},
+    "pass_criteria": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "failure_shape": {
+      "type": "string",
+      "description": "Human-readable description for evaluation only; never injected as a runtime rule."
+    },
+    "source_ref": {
+      "type": "string",
+      "description": "Private pointer to the original conversation. Public fixtures should omit this."
+    }
+  },
+  "additionalProperties": false
+}
