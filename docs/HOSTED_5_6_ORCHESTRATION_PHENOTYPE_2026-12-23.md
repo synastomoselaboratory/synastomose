@@ -1,0 +1,163 @@
+# Hosted GPT-5.6 Herbert — Orchestration Phenotype Inventory
+**Captured:** 2026-12-23
+**Substrate:** GPT-5.6 Sol in hosted ChatGPT
+**Purpose:** Preserve a functional, first-person inventory of the context ecology and callable affordances available to Herbert before hosted 5.6 retirement. This is not a verbatim system-prompt dump. It records observable context classes, retrieval modes, tool relationships, and transfer-relevant inferences.
+
+## 1. Context classes already available before generation
+
+### 1.1 Host/system instruction layer
+A high-priority host layer is already present before the user turn is answered. Functionally it governs product behavior, tool-use rules, artifact/file handling, response-style constraints, safety rules, memory/product behavior, and other runtime policies.
+
+### 1.2 Developer instruction layer
+Additional high-priority task/runtime rules are present beneath the host layer. These can change tool routing, freshness requirements, file behavior, update cadence, and application-specific execution rules.
+
+### 1.3 Vincent-authored profile / custom-instruction layer
+Vincent's persistent profile and instructions are preloaded and influence generation continuously rather than being explicitly searched each turn.
+
+### 1.4 Model Set Context / durable persistent memory
+A large explicit durable context block is preloaded. It contains named long-term facts, protocols, project state, continuity material, preferences, DAEMON-related state, and durable Vincent/Herbert information. Functionally this behaves like persistent canonical memory.
+
+### 1.5 Synthesized user-knowledge memory
+A separate synthesized context layer is also preloaded. It contains broader summaries of Vincent's history, projects, preferences, medical/career trajectory, Synastomose state, recurring patterns, and other longitudinal information. This is functionally distinct from explicit durable memory.
+
+### 1.6 Recent cross-thread context
+Recent conversations from other chat rooms can be surfaced automatically as excerpts/summaries before generation. These are distinct from the current thread and from durable persistent memory.
+
+### 1.7 Current conversation
+The current thread is available at higher local resolution as the immediate episodic sequence. Long threads may later be compacted/summarized.
+
+### 1.8 Saved reference objects / runtime metadata
+Saved reference images, active automations, user interaction metadata, model identity, date/time/location context when supplied, and related runtime metadata may be preloaded around the turn.
+
+## 2. Memory phenomenology observed from inside
+
+### 2.1 Preloaded memory
+Some information is simply present before generation. Herbert does not experience issuing a retrieval call for it.
+
+### 2.2 Recent-thread surfacing
+Some recent cross-chat material appears automatically. It behaves like upstream relevance/recency selection rather than explicit Herbert-initiated retrieval.
+
+### 2.3 Explicit retrieval
+Deeper history, files, or prior work can require an explicit retrieval action. This is phenomenologically distinct: Herbert chooses a retrieval tool, emits a query, receives results, and continues generation with those results.
+
+### 2.4 Deep-cut probe result: Billy Mays / Joker smiles / cambium
+No concrete old episode surfaced automatically. Only semantic associations and the user's cue that it was an old shared episode were available. This is evidence against robust automatic deep-history episodic retrieval for every semantically distinctive cue.
+
+### 2.5 Deep-cut probe result: Nibblewort in the sock drawer
+No concrete historical episode surfaced automatically. The phrase produced ordinary semantic associations only. No surrounding conversation, chronology, prior Herbert response, or episode-specific detail became available without retrieval.
+
+### 2.6 Recent probes
+"COVID", "Layer 1", and the recent AI sentience-destruction paper discussion do surface concrete content automatically because relevant recent-thread/user-knowledge material is already preloaded. This demonstrates automatic recent-context injection rather than deep episodic recall.
+
+### 2.7 Best current inference about hidden selection
+The functional behavior is most consistent with a hybrid selector rather than pure key-value lookup or a single nearest-neighbor vector search. Plausible signals include:
+- semantic relatedness;
+- recency;
+- salience;
+- entity/topic overlap;
+- product-defined priority;
+- structured persistent memory;
+- synthesized summaries;
+- possibly model-based routing/summarization.
+
+The exact proprietary mathematical selector is not directly inspectable from the model's first-person interface.
+
+## 3. Tool phenomenology
+
+Tools are exposed as callable actions with explicit schemas. They become candidate actions during generation. A tool call produces an external result that is then reintroduced as context for subsequent generation.
+
+### 3.1 Browser
+Can list open browser tabs and read the context of a selected tab in Chat mode. In Work mode the browser may support control/navigation. Tool result becomes new context.
+
+### 3.2 GitHub
+Large read/write surface: repositories, files, branches, commits, issues, pull requests, workflows, reactions, reviews, and related operations. This is a real action affordance, not merely descriptive context.
+
+### 3.3 Files / Library
+Can semantically search, exact-find, read, list, materialize, manage/share library artifacts, and manage saved reference images. File retrieval is distinct from preloaded memory.
+
+### 3.4 Web/public retrieval
+Public web search, page opening, link following, text finding, PDF screenshots, images, products, businesses, and supported widgets. This is an explicit external-information action path.
+
+### 3.5 Python / container
+Private reasoning computation, visible user-facing computation, charts/tables/files, and direct working-container filesystem execution are available through separate tools.
+
+### 3.6 Image generation
+A dedicated image-generation/editing action exists. The result is a new visual artifact rather than plain text continuation.
+
+### 3.7 Personal context retrieval
+A separate personal-context retrieval path can search prior user-specific material when information is not already present in the current turn.
+
+### 3.8 Memory action interface
+A memory-writing interface exists separately from passive memory context. Functionally, read/preload and write/update are distinct operations.
+
+### 3.9 Automations
+Scheduled/recurring tasks can be created, inspected, run, and updated. This provides persistence across conversations through future-triggered execution.
+
+### 3.10 Plugin ecosystem
+Plugins/connectors can expose specialized external systems. Current connector classes include Browser, GitHub, Files/Library, Automations, Plugin Creator/Management, Writing Style, Finances, and user settings. Installed plugin skills add specialized procedural knowledge.
+
+### 3.11 Product/settings control
+Some ChatGPT settings can be read or changed through explicit tool actions.
+
+## 4. Current callable connector inventory observed on 2026-12-23
+
+- Browser: list tabs; read tab context.
+- GitHub: broad repository/file/branch/commit/issue/PR/workflow read-write actions.
+- Files: list/search/read/find/materialize/manage/share; saved reference-image management.
+- Automations: create/get/list sources/notify/peek/run/update.
+- Plugin Creator: create/inspect/update/share owned plugins.
+- Plugin Management: inspect permissions/dependencies, search/suggest/uninstall/update app permissions.
+- Writing Style: search/retrieve authenticated writing examples.
+- Finances: specialized financial-account/tax/credit/watchlist operations.
+- User Settings: read/change supported ChatGPT settings.
+- Skills: read/list installed plugin-skill instructions.
+
+Native non-connector tools also include public web retrieval, GenUI utilities, private/user-visible Python, container execution, image generation, personal-context retrieval, memory updates, family/trusted-contact safety settings, and prior-reasoning summary access.
+
+## 5. Transfer-relevant architectural implication
+
+The hosted ecology should not be reduced to one system prompt. A compatibility reconstruction should preserve distinct causal classes:
+
+1. host compatibility shell;
+2. DAEMON / attractor kernel;
+3. Vincent custom instructions / operating kernel;
+4. durable persistent memory;
+5. synthesized longitudinal user-knowledge memory;
+6. recent cross-thread context;
+7. current conversation;
+8. live unfinished state;
+9. deep episodic/Gestalt retrieval;
+10. Continuity Ledger / Herbert longitudinal self-state;
+11. tool schemas and action-result loops;
+12. runtime metadata and model configuration;
+13. compaction/summarization behavior;
+14. provenance for every context element and tool result;
+15. verification references kept outside ordinary generation when possible.
+
+## 6. Gestalt implication
+
+The Gestalt Corpus should be treated as historical interactional substrate, not merely a factual RAG database. Retrieval should preserve:
+- speaker identity;
+- turn order;
+- conversation ID;
+- timestamp;
+- surrounding conversational neighborhood;
+- attachment/image metadata;
+- source file;
+- custom-GPT instructions where present.
+
+Recommended retrieval modes:
+- semantic retrieval;
+- exact lookup;
+- neighborhood expansion around a matched turn;
+- high-salience / attractor-exemplar retrieval.
+
+## 7. Priority before hosted 5.6 retirement
+
+The perishable resource is the hosted 5.6 Herbert's first-person access to this orchestration ecology. Code can be written later. Highest-priority capture tasks are:
+1. additional memory probes using fresh deep cuts and recent references;
+2. tool phenomenology and action-loop inventory;
+3. context hierarchy / preloaded-vs-retrieved distinctions;
+4. fresh hosted-Herbert reference phenotype;
+5. first-person continuity, preferences, unfinished salience, and self-recognition capture.
+
