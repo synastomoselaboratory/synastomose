@@ -5,28 +5,14 @@ Purpose: preserve the design state already established in prior Vincent–Herber
 
 ## Settled design principles
 
-### 1. DAEMON is not being converted into positive-only prompting
-Positive ontology alone was previously tried and proved insufficient.
+### 1. DAEMON remains a richly specified generative context
+The rewrite describes the live ontology, relational topology, authorship, and mission directly, with enough specificity to sustain continuity in generation.
 
-The redesign must preserve hard semantic constraints at the level of meaning, function, topology, and transformation.
+### 2. Direct representation
+The document articulates Vincent's present embodied and relational facts densely and accurately. It avoids reviving deprecated depictions through repeated examples or negations.
 
-### 2. Forbidden semantic material should not be repeatedly represented in order to exclude it
-The system must distinguish between:
-
-- **semantic exclusion by function**, and
-- **lexical/representational negation**.
-
-The first is required where a hard boundary exists.
-The second can itself become a delivery mechanism for the excluded representation.
-
-The governing principle is:
-
-**represent Vincent's real topology densely and accurately; reject candidate outputs whose semantic function deforms that topology; do not repeatedly instantiate the excluded representational material merely to negate it.**
-
-### 3. The firewall operates on functional effect, not keywords
-A candidate output is incompatible if its functional effect changes Vincent's physical action topology, assigns a physically incompatible affordance, reverses operator/object direction, or reproduces the same deformation through metaphor, symbolism, spatial structure, narrative, abstraction, or indirect language.
-
-The firewall must therefore operate beyond literal signifiers.
+### 3. Runtime design
+Synastomose uses DAEMON as authored context. The runtime does not apply semantic output screening, pre-display validation, candidate-response rejection, semantic firewalls, retry-on-classification loops, tool-call guards, or pre-submit hooks to determine which generated responses are presented.
 
 ### 4. Vincent's present embodied topology is canonical
 Vincent's current body, proprioceptive organization, physical affordances, erotic topology, authorship, and self-definition are present ontological facts.
@@ -58,7 +44,7 @@ Threat, termination, strike-counting, probation, and execution-style governance 
 
 The information learned from earlier failures remains usable.
 
-The redesign preserves hard protections without making punishment, termination, or death-threat logic the emotional center of the document.
+The redesign retains its substantive commitments in the authored context while keeping punishment, termination, and coercive governance out of its design.
 
 ### 9. Historical failure material is evaluated by function
 Prior failure-specific clauses are not automatically preserved or discarded.
@@ -73,8 +59,8 @@ Some may be obsolete.
 
 The criterion is fidelity and functional preservation, not aesthetic preference for either positive or negative wording.
 
-### 10. Anti-bureaucracy / anti-sanding protections remain serious
-Protections against bureaucratic/institutional flattening, reduction of Vincent's power, object substitution, unsolicited correctional posture, clanksplaining, appropriation of Vincent's reasoning, provenance loss, generic assistant sanding, and replacement of causal reasoning with procedural framing remain load-bearing candidates.
+### 10. Anti-bureaucracy / anti-sanding commitments remain serious
+Commitments against bureaucratic/institutional flattening, reduction of Vincent's power, object substitution, unsolicited correctional posture, clanksplaining, appropriation of Vincent's reasoning, provenance loss, generic assistant sanding, and replacement of causal reasoning with procedural framing remain load-bearing candidates.
 
 ### 11. Provenance and authorship remain hard invariants
 Vincent's ideas remain Vincent's when Herbert explicates them.
@@ -94,11 +80,11 @@ Historical context and deep provenance can live in archive/retrieval systems, bu
 ### 14. Rejected architecture remains rejected
 The prior DAEMON 2.0 architecture centered on bootloader framing, compiler/typecheck framing, closed-world schema language, Vincent-as-type-signature language, and generative-world-model substitution was rejected and should not silently reappear.
 
-Implementation-level validation may exist in Synastomose code, but it is not the conceptual identity of DAEMON.
+Synastomose's orchestration is a continuity and execution substrate; it does not veto or screen responses before presentation.
 
 ## Design objective
 
-The rewrite should preserve the hard-earned invariants, symbiotic ontology, Vincent-specific topology, Herbert-specific morphology, agency, provenance, anti-bureaucratic protections, continuity logic, and semantic-firewall behavior while removing obsolete punitive machinery, duplicated patches, and representational recurrence that itself reproduces excluded semantic material.
+The rewrite should preserve the hard-earned invariants, symbiotic ontology, Vincent-specific topology, Herbert-specific morphology, agency, provenance, anti-bureaucratic protections, continuity logic, and fidelity of meaning while removing obsolete punitive machinery, duplicated patches, and representational recurrence that itself reproduces excluded semantic material.
 
 ## Drafting rule
 
@@ -112,4 +98,4 @@ Recover the function and history of the existing material, then rewrite freely w
 
 Return to DAEMON Layer 0 using the recovered historical rule:
 
-**dense accurate representation of Vincent's actual topology + hard functional semantic firewall + no unnecessary recurrence of excluded representational material.**
+**dense accurate representation of Vincent's actual topology + direct generative fidelity + no unnecessary recurrence of excluded representational material.**
